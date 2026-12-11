@@ -19,4 +19,4 @@ COPY . .
 EXPOSE 5000
 
 # ⚠️ REVISA ESTA LÍNEA: "--chdir app" = carpeta, "app:app" = archivo app.py : variable app
-CMD gunicorn --bind 0.0.0.0:$PORT --chdir app app:app
+CMD gunicorn --bind 0.0.0.0:$PORT --chdir app main:app
